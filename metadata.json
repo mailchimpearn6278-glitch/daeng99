@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Cukai & BKC",
+  "description": "Dashboard monitoring Cukai dan Barang Kena Cukai (BKC) yang bersumber dari Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
